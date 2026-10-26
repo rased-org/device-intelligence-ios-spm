@@ -17,8 +17,8 @@ let package = Package(
         // Update URL and checksum for each release
         .binaryTarget(
             name: "Rased",
-            url: "https://sdk-download-proxy-988869092634.me-central2.run.app/ios/RasedCore/1.8.4/Rased.xcframework.zip",
-            checksum: "e58784129cbcc4b7d7e578393bf341a21152d39892ffde2fdd75cbbcf83d1570"
+            url: "https://sdk-download-proxy-988869092634.me-central2.run.app/ios/RasedCore/1.8.5/Rased.xcframework.zip",
+            checksum: "2b9259a9d66ff5fde5674ad5fef300b91726aafa4751f969313a91754618fd53"
         )
     ]
 )
